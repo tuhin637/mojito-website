@@ -8,7 +8,7 @@ const navLinks = [
 	title: "About Us",
  },
  {
-	id: "art",
+	id: "work",
 	title: "The Art",
  },
  {
@@ -21,13 +21,13 @@ const cocktailLists = [
  {
 	name: "Chapel Hill Shiraz",
 	country: "AU",
-	detail: "Bottle",
+	detail: "Battle",
 	price: "$10",
  },
  {
-	name: "Caten Malbec",
-	country: "AR",
-	detail: "Bottle",
+	name: "Caten Malbee",
+	country: "AU",
+	detail: "Battle",
 	price: "$49",
  },
  {
@@ -48,13 +48,13 @@ const mockTailLists = [
  {
 	name: "Tropical Bloom",
 	country: "US",
-	detail: "Bottle",
+	detail: "Battle",
 	price: "$10",
  },
  {
 	name: "Passionfruit Mint",
 	country: "US",
-	detail: "Bottle",
+	detail: "Battle",
 	price: "$49",
  },
  {
@@ -72,10 +72,18 @@ const mockTailLists = [
 ];
 
 const profileLists = [
- { imgPath: "/images/profile1.png" },
- { imgPath: "/images/profile2.png" },
- { imgPath: "/images/profile3.png" },
- { imgPath: "/images/profile4.png" },
+ {
+	imgPath: "/images/profile1.png",
+ },
+ {
+	imgPath: "/images/profile2.png",
+ },
+ {
+	imgPath: "/images/profile3.png",
+ },
+ {
+	imgPath: "/images/profile4.png",
+ },
 ];
 
 const featureLists = [
@@ -109,9 +117,21 @@ const openingHours = [
 ];
 
 const socials = [
- { name: "Instagram", icon: "/images/insta.png", url: "#" },
- { name: "X (Twitter)", icon: "/images/x.png", url: "#" },
- { name: "Facebook", icon: "/images/fb.png", url: "#" },
+ {
+	name: "Instagram",
+	icon: "/images/insta.png",
+	url: "#",
+ },
+ {
+	name: "X (Twitter)",
+	icon: "/images/x.png",
+	url: "#",
+ },
+ {
+	name: "Facebook",
+	icon: "/images/fb.png",
+	url: "#",
+ },
 ];
 
 const allCocktails = [
@@ -121,23 +141,23 @@ const allCocktails = [
 	image: "/images/drink1.png",
 	title: "Simple Ingredients, Bold Flavor",
 	description:
-	 "Crafted with fresh mint, zesty lime, premium white rum, and a splash of soda — the Classic Mojito is the ultimate summer sip. Light, crisp, and endlessly refreshing.",
+	 "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
  },
  {
 	id: 2,
 	name: "Raspberry Mojito",
 	image: "/images/drink2.png",
-	title: "A Fruity Twist on a Timeless Classic",
+	title: "A Zesty Classic That Never Fails",
 	description:
-	 "Muddled raspberries meet fresh mint and sparkling soda for a vibrant, berry-forward mojito. Sweet, tangy, and beautifully pink — it is summer in a glass.",
+	 "The Margarita is a classic that balances tangy lime, smooth tequila, and a touch of sweetness. Shaken, frozen, or on the rocks—it’s always crisp & refreshing.",
  },
  {
 	id: 3,
 	name: "Violet Breeze",
 	image: "/images/drink3.png",
-	title: "Floral Notes, Crisp Finish",
+	title: "Simple Ingredients, Bold Flavor",
 	description:
-	 "A delicate blend of violet liqueur, elderflower, and fresh citrus, topped with sparkling water. Elegant and aromatic — this one is as beautiful as it tastes.",
+	 "Made with tequila, lime juice, and orange liqueur, the Margarita is easy to make and full of character. Add a salted rim for the perfect drink on summer nights.",
  },
  {
 	id: 4,
@@ -145,7 +165,7 @@ const allCocktails = [
 	image: "/images/drink4.png",
 	title: "Crafted With Care, Poured With Love",
 	description:
-	 "Blue Curacao gives this mojito its striking ocean hue, while fresh lime and mint keep it perfectly balanced. A showstopper at any gathering.",
+	 "Each cocktail is made with fresh ingredients and a passion for perfecting every pour, whether you're celebrating or simply relaxing.",
  },
 ];
 

@@ -2,34 +2,23 @@ import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 import { navLinks } from '../../constants/index.ts'
 
-const Navbar = () => {
-    useGSAP(() => {
-        // Animate nav items in on load
-        gsap.from('nav div a, nav div ul li', {
-            opacity: 0,
-            y: -20,
-            duration: 0.8,
-            ease: 'power2.out',
-            stagger: 0.08,
-            delay: 0.3,
-        });
 
+const Navbar = () => {
+
+    useGSAP(() => {
         const navTween = gsap.timeline({
             scrollTrigger: {
-                trigger: '#hero',
-                start: 'bottom 80%',
-                toggleActions: 'play none none reverse',
+                trigger: 'nav',
+                start: 'bottom top'
             }
         });
 
-        // FIX: was "backgroundFilter" — correct CSS property is "backdropFilter"
-        navTween.to('nav', {
-            backgroundColor: 'rgba(0,0,0,0.6)',
-            backdropFilter: 'blur(12px)',
-            borderBottom: '1px solid rgba(231,211,147,0.15)',
-            duration: 0.6,
+        navTween.fromTo('nav', { backgroundColor: 'transparent'}, {
+            backgroundColor: '#00000050', 
+            backgroundFilter: 'blur(10px)',  
+            duration: 1,
             ease: 'power2.inOut',
-        });
+        })
     })
 
   return (
