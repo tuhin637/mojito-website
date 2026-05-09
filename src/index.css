@@ -449,3 +449,42 @@ body {
         }
     }
 }
+
+/* ── Performance: GPU compositing hints ── */
+
+/* Animated elements get their own compositor layer */
+.left-leaf,
+.right-leaf,
+#c-left-leaf,
+#c-right-leaf,
+#f-left-leaf,
+#f-right-leaf,
+#m-left-leaf,
+#m-right-leaf {
+    will-change: transform;
+}
+
+video {
+    will-change: contents;
+}
+
+.masked-img {
+    will-change: transform;
+    transform-origin: center center;
+}
+
+/* Prevent layout shift during hero text animation */
+.title {
+    overflow: hidden;
+}
+
+/* Smooth tab cursor while animating */
+#menu button:disabled {
+    cursor: default;
+    pointer-events: none;
+}
+
+/* Fix: subtitle lines need overflow hidden for yPercent clip */
+.subtitle {
+    overflow: hidden;
+}
